@@ -23,6 +23,7 @@
 	or obtain a new link from same page
     unzip:
        tar -xf spark-2.1.0-bin-hadoop2.7.tgz
+
     **Below optional steps are to add spark bin into the path(you could directly use it like, /path_to_spark_extracted_dir/bin/spark-shell):**
 
 	sudo mkdir -p /usr/local/spark/
@@ -32,5 +33,20 @@
 	sudo chmod 777 -R /usr/local/spark
 
 # Run application
+	I have packed main spark-job and its dependencies into a jar and added in web project, so downloading it might take a while due to the size
+
+	1. git clone https://github.com/snathan86/author-group-web.git
+
+	2. cd author-group-web/
+
+	3. chmod 777 run_app.sh
+
+    **edit spark-submit statement based on  your spark configuration and input file path placement**
+    **eg.**
+		**/Users/svijayaraja/sparkPlace/spark-2.1.0-bin-hadoop2.7/bin/spark-submit --class "medline.articles.Main" --master local[2] libs_local/medline.jar /tmp/exercise/input/med.json**
+
+       4. ./run_app.sh
+
+   Note: First time it might take some time as webapp has to download all dependencies
 
 # Steps to build each components(In case of binary compatibility issues)
