@@ -3,9 +3,13 @@
 * [Steps to build each components(In case of binary compatibility issues)](https://github.com/snathan86/author-group/wiki#steps-to-build-each-componentsin-case-of-binary-compatibility-issues)
 
 # Prerequisites
-Scala version : 2.11.8
-sbt version   : 0.13.13
-Java version  : 1.8+
+### Softwares
+     Scala version : 2.11.8
+
+     sbt version   : 0.13.13
+
+     Java version  : 1.8+
+     Spark: 2.1.0
 
 Installation on Ubuntu/Mac:
 
