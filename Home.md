@@ -1,8 +1,4 @@
-Welcome to the author-group wiki!
 
-* * * hedddd3d
-d3d3d
-1. 1. 1. 1. 1. 1. 
-* * * 
-1. 1. 1. 
-1.1.2
+* Prerequisites
+Run application
+Steps to build each components(In case of binary compatibility issues)
