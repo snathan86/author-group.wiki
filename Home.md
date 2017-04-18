@@ -40,11 +40,17 @@
 	2. cd author-group-web/
 
 	3. chmod 777 run_app.sh
-        4. edit spark-submit statement based on  your spark configuration and input file path placement
+     4. edit spark-submit statement based on  your spark configuration and input file path placement
            eg.
 		/Users/svijayaraja/sparkPlace/spark-2.1.0-bin-hadoop2.7/bin/spark-submit --class "medline.articles.Main" --master local[2] libs_local/medline.jar /tmp/exercise/input/med.json
 
-      5. ./run_app.sh
+     5. ./run_app.sh
          Note: First time it might take some time as webapp has to download all dependencies
 
 # Steps to build each components(In case of binary compatibility issues)
+### Commons/Models:
+     git clone https://github.com/snathan86/author-group-model.git
+
+		cd author-group-model/
+
+		sbt publish-local
