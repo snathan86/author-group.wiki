@@ -18,18 +18,18 @@
 ### Spark set up
 * Download spark and unarchive:
 
-         wget http://d3kbcqa49mib13.cloudfront.net/spark-2.1.0-bin-hadoop2.7.tgz
-         incase above link is broken , download it directly from http://spark.apache.org/downloads.html
-	or obtain a new link from same page
-         tar -xf spark-2.1.0-bin-hadoop2.7.tgz
+       wget http://d3kbcqa49mib13.cloudfront.net/spark-2.1.0-bin-hadoop2.7.tgz
+
+       incase above link is broken , download it directly from http://spark.apache.org/downloads.html or obtain a new link from same page
+       tar -xf spark-2.1.0-bin-hadoop2.7.tgz
 
 * Below optional steps are to add spark bin into the path(you could directly use it like, /path_to_spark_extracted_dir/bin/spark-shell):
 
-     sudo mkdir -p /usr/local/spark/
-     sudo mv -r spark-2.1.0-bin-hadoop2.7/* /usr/local/spark/
-     Edit ~/.bashrc add export PATH=$PATH:/usr/local/spark/bin
-     source ~/.bashrc
-     sudo chmod 777 -R /usr/local/spark
+       sudo mkdir -p /usr/local/spark/
+       sudo mv -r spark-2.1.0-bin-hadoop2.7/* /usr/local/spark/
+       Edit ~/.bashrc add export PATH=$PATH:/usr/local/spark/bin
+       source ~/.bashrc
+       sudo chmod 777 -R /usr/local/spark
 
 # Run application
 	I have packed main spark-job and its dependencies into a jar and added in web project, so downloading it might take a while due to the size
